@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local env files (never commit secrets!)
+.env
+.env*.local
+
+# demo persistence files
+/.data/
+
+# debug & misc
+npm-debug.log*
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
